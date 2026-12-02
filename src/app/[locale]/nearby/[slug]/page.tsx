@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: Props) {
   const [name, description] = place.copy[locale];
   const title = locale === 'en' ? name + ' | Cluj-Napoca Visitor Guide' : name + '｜克卢日-纳波卡游览指南';
   const metadata = pageMetadata(locale, path, title, description);
-  return { ...metadata, openGraph: { ...metadata.openGraph, images: [getPhoto(place)] } };
+  return { ...metadata, openGraph: { ...metadata.openGraph, images: [siteUrl + getPhoto(place)] } };
 }
 
 const heading = 'text-2xl md:text-3xl font-semibold mb-4';
@@ -80,7 +80,7 @@ export default async function NearbyDetail({ params }: Props) {
             </div>
             <figure>
               <img src={photo} alt={name} className="aspect-[4/3] w-full rounded-xl object-cover [background:var(--border-color)]" referrerPolicy="no-referrer" />
-              <figcaption className="mt-2 text-sm [color:var(--text-secondary)]">{labels.photo} · <a className={link} href={place.source}>Visit Cluj</a></figcaption>
+              <figcaption className="mt-2 text-sm [color:var(--text-secondary)]">{labels.photo} · <a className={link} href="https://commons.wikimedia.org/wiki/File:Central_Park_Cluj-Napoca.jpg">Marius Benta</a> · <a className={link} href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · {locale === 'en' ? 'Photographed in 2007; original Flickr photograph, displayed without edits.' : '摄于 2007 年；Flickr 原始照片，未编辑。'}</figcaption>
             </figure>
           </div>
         </header>
@@ -101,6 +101,7 @@ export default async function NearbyDetail({ params }: Props) {
               ))}
             </dl>
             <a href={place.source} className={link + ' mt-4 inline-block'}>{labels.source} · Visit Cluj ↗</a>
+            <p className="mt-3 text-sm [color:var(--text-secondary)]">{locale === 'en' ? 'Sources checked: ' : '资料核对：'}<time dateTime="2026-12-02">2026-12-02</time>{locale === 'en' ? ' · Unirii Square editorial team. Check the venue’s current notice before visiting.' : ' · 联合广场编辑团队。到访前请以场馆最新公告为准。'}</p>
           </section>
           <section>
             <h2 className={heading}>{labels.route}</h2>

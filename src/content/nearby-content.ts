@@ -37,7 +37,7 @@ function palace(
   return { slug, localName, address, kind: 'architecture', source: palaceSource, copy: { en, zh } };
 }
 
-export const places: Place[] = [
+const candidates: Place[] = [
   palace('wass', 'Palatul Wass', 'Piața Unirii 11',
     ['Wass Palace', 'This small townhouse on Unirii Square mixes Renaissance, classical and Rococo details. Countess Otilia Wass held literary salons here, and the Dunky brothers later rented the ground floor for photography.', 'Start beside the Matthias Corvinus monument and cross to number 11 on the southwest side of the square.', 'Include the narrow façade and the grander Jósika Palace in one frame to show their difference in scale.', 'Continue along the same frontage to numbers 10 and 9 for Jósika and Rhédey palaces.', 'What connects the house to the history of photography?', 'The Dunky brothers, early press photographers in Transylvania, rented premises in the building from 1886.'],
     ['瓦什宫', '联合广场上这座尺度较小的宅邸兼具文艺复兴、古典主义和洛可可细节。奥蒂莉娅·瓦什伯爵夫人曾在此举办文学沙龙，敦基兄弟后来租用底层经营摄影。', '从马加什·科尔维努斯纪念像出发，经行人过街处走到广场西南侧的 11 号。', '把窄立面和旁边更高大的约希卡宫一起入镜，体量差异最容易看清。', '沿同一排建筑走到 10 号和 9 号，可接着看约希卡宫和雷代伊宫。', '这里与摄影史有什么关系？', '特兰西瓦尼亚早期新闻摄影师敦基兄弟从 1886 年起在楼内租用场地。']),
@@ -246,8 +246,11 @@ export const places: Place[] = [
   },
 ];
 
+// Publish only complete entries whose photo reuse has been verified.
+export const places = candidates.filter(place => place.slug === 'central-park');
+
 export const getPlace = (slug: string) => places.find(place => place.slug === slug);
-export const getPhoto = (place: Place) => images[place.slug];
+export const getPhoto = (place: Place) => place.slug === 'central-park' ? '/nearby/central-park.jpg' : images[place.slug];
 
 export function placeMap(place: Place) {
   const query = [place.localName, ...(

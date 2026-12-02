@@ -2,7 +2,7 @@ export const nearbyLabels = {
   en: {
     nearby: 'Explore nearby',
     directory: 'Places to visit near Unirii Square',
-    intro: 'Walk from Piața Unirii to historic palaces, museums and churches in Cluj-Napoca. Save the hillside parks and outlying venues for a longer outing.',
+    intro: 'Continue from Piața Unirii to Central Park for a green break. The guide includes a place map, a walking approach and practical visiting notes.',
     all: 'See all nearby places',
     home: 'Unirii Square',
     about: 'About the site',
@@ -35,7 +35,7 @@ export const nearbyLabels = {
   zh: {
     nearby: '周边游览',
     directory: '联合广场周边景点',
-    intro: '从联合广场步行，看克卢日-纳波卡的历史宫邸、博物馆和教堂。山坡公园和市郊场馆适合留出更长时间另走一程。',
+    intro: '从联合广场步行至中央公园，在林荫与湖畔放慢脚步。指南提供专属地图、接近路线及实用参观信息。',
     all: '查看全部周边景点',
     home: '联合广场',
     about: '关于景点',
