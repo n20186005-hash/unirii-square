@@ -1,8 +1,9 @@
-import { NextIntlClientProvider } from 'next-intl';
+import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import { getMessages, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/page-metadata';
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -14,33 +15,9 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) notFound();
   const messages = (await import(`@/messages/${locale}.json`)).default;
-  const baseUrl = 'https://thekingsgarden.info';
-
-  const zhUrl = `${baseUrl}/`;
-  const enUrl = `${baseUrl}/en`;
-  const selfUrl = locale === 'zh' ? zhUrl : enUrl;
-
-  return {
-    title: messages.meta.title,
-    description: messages.meta.description,
-    alternates: {
-      canonical: selfUrl,
-      languages: {
-        'zh': zhUrl,
-        'en': enUrl,
-        'x-default': zhUrl,
-      },
-    },
-    openGraph: {
-      title: messages.meta.title,
-      description: messages.meta.description,
-      url: selfUrl,
-      siteName: "The King's Garden",
-      locale: locale === 'zh' ? 'zh_CN' : 'en_US',
-      type: 'website',
-    },
-  };
+  return pageMetadata(locale, '/', messages.meta.title, messages.meta.description);
 }
 
 export default async function LocaleLayout({
@@ -52,7 +29,7 @@ export default async function LocaleLayout({
 }) {
   const { locale } = await params;
 
-  if (!routing.locales.includes(locale as any)) {
+  if (!hasLocale(routing.locales, locale)) {
     notFound();
   }
 
