@@ -1,7 +1,6 @@
 'use client';
 
 import { useLocale } from 'next-intl';
-import { useRouter, usePathname } from 'next/navigation';
 import { routing, type Locale } from '@/i18n/routing';
 import { useState, useRef, useEffect } from 'react';
 
@@ -12,8 +11,6 @@ const labels: Record<string, string> = {
 
 export default function LanguageToggle() {
   const locale = useLocale();
-  const router = useRouter();
-  const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
 
@@ -30,25 +27,12 @@ export default function LanguageToggle() {
   function switchLocale(next: Locale) {
     setOpen(false);
     
-    // 如果当前已经在目标语言，不执行任何操作
     if (next === locale) return;
-
+    const { pathname, search, hash } = window.location;
     const segments = pathname.split('/').filter(Boolean);
-    
-    // Remove current locale prefix if present
-    if (routing.locales.includes(segments[0] as Locale)) {
-      segments.shift();
-    }
-    
-    // Construct new path
-    const pathWithoutLocale = segments.length > 0 ? `/${segments.join('/')}` : '/';
-    
-    // Navigate
-    if (next === routing.defaultLocale) {
-      router.push(pathWithoutLocale);
-    } else {
-      router.push(`/${next}${pathWithoutLocale === '/' ? '' : pathWithoutLocale}`);
-    }
+    if (routing.locales.some(value => value === segments[0])) segments.shift();
+    const target = ['', next, ...segments].join('/');
+    window.location.assign(target + search + hash);
   }
 
   return (
