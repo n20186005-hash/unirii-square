@@ -1,0 +1,276 @@
+{
+  "botanical-garden": {
+    "caption": {
+      "en": "Garden paths in the Alexandru Borza Botanical Garden",
+      "zh": "亚历山德鲁·博尔扎植物园的园内步道"
+    },
+    "sourceExtra": "https://gradinabotanica.ubbcluj.ro/en/",
+    "sourceExtraLabel": "Babeș-Bolyai University Botanic Garden",
+    "faq": {
+      "en": [
+        [
+          "Which entrance should I navigate to?",
+          "Use Strada Republicii 42, the address published by the university garden. Central Park is a separate place beside the river; its name is not a substitute for this entrance."
+        ],
+        [
+          "Are the garden and glasshouses open on the same schedule?",
+          "Check both before buying a ticket. The city guide distinguishes periods when the glasshouses are closed, so garden admission alone does not establish that the tropical collections are accessible."
+        ],
+        [
+          "Is this a free public park?",
+          "The botanical garden has ticketed admission. The city lists concessions and exemptions, while the university’s ticket page is the place to check current prices and the documents required."
+        ],
+        [
+          "What can I look for outside the glasshouses?",
+          "The outdoor collections include ornamental, geographic, systematic, economic and medicinal sectors. The Japanese garden has a teahouse beside a small lake; choose a few sectors rather than treating every planted area as one display."
+        ],
+        [
+          "Is the botanical museum the same as the living garden?",
+          "The botanical museum is a collection within the garden complex, with preserved specimens. It offers a different way to study plants from the outdoor beds; confirm museum access separately if it is central to your visit."
+        ],
+        [
+          "Can I arrange a professional photo session?",
+          "The city guide lists a separate professional photo/video fee. Contact the garden before arranging a wedding, group or commercial session, rather than assuming an ordinary entrance ticket covers it."
+        ]
+      ],
+      "zh": [
+        [
+          "导航应选哪个入口？",
+          "使用大学植物园公布的共和国街 42 号（Strada Republicii 42）。河边的中央公园是另一个地点，不能用它的名字代替植物园入口。"
+        ],
+        [
+          "园区和温室的开放时段相同吗？",
+          "购票前分别确认。市旅游页面区分温室关闭期间的票价，因此能进园并不代表当天能看热带植物温室。"
+        ],
+        [
+          "这里是免费公共公园吗？",
+          "植物园实行门票制。市旅游页面列有优惠与免票对象；现行价格及所需证明请以大学的票务页面为准。"
+        ],
+        [
+          "不进温室可以看什么？",
+          "室外设有观赏、植物地理、系统分类、经济及药用植物等区。日式园有小湖旁的茶室；可挑几个主题比较，避免把不同植物区当成同一种展示。"
+        ],
+        [
+          "植物博物馆和活植物园相同吗？",
+          "植物博物馆是园区内以保存标本为主的收藏，与室外活植物展示不同。若主要想看馆藏，出发前另外确认博物馆开放安排。"
+        ],
+        [
+          "能在这里安排专业摄影吗？",
+          "市旅游页面列有独立的专业摄影与摄像费用。婚礼、团体或商业拍摄应先联系园方，不能默认普通入园票已涵盖。"
+        ]
+      ]
+    },
+    "photo": {
+      "author": "Cristian Bortes",
+      "source": "https://commons.wikimedia.org/wiki/File:Gradina_Botanica_Cluj-Napoca.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2007-06-03",
+      "sha1": "792eecd58945eeb36b9ac3e10c1294506035b352"
+    }
+  },
+  "tailors-tower": {
+    "caption": {
+      "en": "Tailors’ Tower and adjoining city wall",
+      "zh": "裁缝塔及相连的旧城墙"
+    },
+    "faq": {
+      "en": [
+        [
+          "Which address identifies the tower?",
+          "Visit Cluj lists Strada Baba Novac 2. From Unirii Square, use the university streets and continue east along Mihail Kogălniceanu to its Baba Novac end."
+        ],
+        [
+          "Why is it named after tailors?",
+          "The tailors’ guild maintained this defensive tower at the southeast corner of the expanded medieval walls. It was part of the city’s fortifications, rather than a palace or a church."
+        ],
+        [
+          "What is inside today?",
+          "The restored tower and wall fragment serve as the Centre for Urban Culture. Check the current exhibition and event programme through the municipal venue website before planning an indoor visit."
+        ],
+        [
+          "What visiting hours does the city guide give?",
+          "The Visit Cluj listing checked on 9 December 2026 gives 10:00–18:00 daily. Confirm the venue’s current notice before setting out, especially if an exhibition is your main reason for going."
+        ],
+        [
+          "What can I see if I arrive after closing?",
+          "From the public pavement, look at where the projecting tower joins the wall. The city’s visitor page also links a virtual 3D tour for exploring beyond the exterior."
+        ],
+        [
+          "Which historic feature should I look for first?",
+          "Start with the tower’s defensive position and narrow firing openings, then follow the adjoining wall line. This makes its original purpose easier to read than looking only at the restored exhibition entrance."
+        ]
+      ],
+      "zh": [
+        [
+          "用哪个地址找裁缝塔？",
+          "克卢日旅游局列出巴巴·诺瓦克街 2 号。从联合广场经大学街区，沿米哈伊尔·科格尔尼恰努街向东到巴巴·诺瓦克街一端。"
+        ],
+        [
+          "为什么以裁缝命名？",
+          "裁缝行会负责维护这座位于扩建中世纪城墙东南角的防御塔。它属于城市防御工事，并非宫邸或教堂。"
+        ],
+        [
+          "今天塔内是什么？",
+          "修复后的塔楼和一段城墙作为城市文化中心使用。计划入内时，先从市属场馆网站查看当期展览与活动。"
+        ],
+        [
+          "市旅游页面列出的开放时间是几点？",
+          "2026 年 12 月 9 日核对的 Visit Cluj 页面列为每日 10:00 至 18:00。若专程看展，出发前仍应核对场馆最新公告。"
+        ],
+        [
+          "闭馆后还有什么可看？",
+          "可以从公共人行道观察塔楼突出于城墙的位置，以及两者如何连接。旅游局页面还提供三维虚拟导览，方便补看外观以外的空间。"
+        ],
+        [
+          "先看哪项历史特征比较容易理解？",
+          "先辨认塔楼的防御位置和狭窄射击孔，再顺着相连城墙看。这样比只看修复后的展览入口更容易理解它原来的用途。"
+        ]
+      ]
+    },
+    "photo": {
+      "author": "Rosenborg BK Fan",
+      "source": "https://commons.wikimedia.org/wiki/File:Tailors%27_Bastion_in_Cluj-Napoca,_Transylvania,_Romania.jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2026-10-02",
+      "sha1": "dfe3561e64128e0456cd9b759cac05c203e77aee"
+    }
+  },
+  "orthodox-cathedral": {
+    "caption": {
+      "en": "Orthodox cathedral on Avram Iancu Square, photographed in 2012",
+      "zh": "2012 年拍摄的阿夫拉姆·扬库广场东正教主教座堂"
+    },
+    "faq": {
+      "en": [
+        [
+          "Is this St Michael’s Church on Unirii Square?",
+          "They are different buildings. The Orthodox cathedral is on Piața Avram Iancu, east of Unirii Square; use that square in your map search to avoid the Gothic church at the starting point."
+        ],
+        [
+          "When was the cathedral built?",
+          "The city’s tourism page dates construction to 1923–1933 and names Constantin Pomponiu and George Cristinel as its architects. It is a twentieth-century landmark, unlike the medieval church on Unirii Square."
+        ],
+        [
+          "What distinguishes its architecture?",
+          "Look at the central plan and dome, which combine Byzantine, Brâncovenesc and older Romanian church influences. The exterior provides a useful comparison with the Gothic forms back at Unirii Square."
+        ],
+        [
+          "What is worth looking at inside?",
+          "When visitor access is permitted, look for the Byzantine-style Murano mosaic decoration. The city guide associates this with the restoration begun in 1996; worship and parish instructions take priority."
+        ],
+        [
+          "Can I rely on a fixed sightseeing timetable?",
+          "The city listing does not provide general visitor hours. Consult the archdiocese’s current service and access information before planning an interior visit, and ask before photographing worshippers or the interior."
+        ],
+        [
+          "Is the archdiocese’s museum collection the same as the cathedral visit?",
+          "The city guide also describes a religious-art and documentary collection, including icons and liturgical objects. Do not assume this collection is included in ordinary cathedral access; ask the archdiocese about its separate visiting arrangements."
+        ]
+      ],
+      "zh": [
+        [
+          "这是联合广场上的圣米迦勒教堂吗？",
+          "两者是不同建筑。东正教主教座堂位于联合广场以东的阿夫拉姆·扬库广场，导航时使用该广场名称，避免误回起点的哥特式教堂。"
+        ],
+        [
+          "主教座堂是什么年代建的？",
+          "市旅游页面将建设年代列为 1923 至 1933 年，建筑师为康斯坦丁·蓬波尼乌与乔治·克里斯蒂内尔。它是二十世纪地标，与联合广场的中世纪教堂年代不同。"
+        ],
+        [
+          "建筑外观有哪些辨识重点？",
+          "看集中式平面和中央穹顶，它们融合拜占庭、布伦科维亚及罗马尼亚传统教堂的元素。可与联合广场的哥特式轮廓比较。"
+        ],
+        [
+          "室内值得留意什么？",
+          "允许游客进入时，可看拜占庭风格的穆拉诺马赛克装饰。市旅游页面将其与 1996 年开始的修复相连；现场以礼拜及教区指引为先。"
+        ],
+        [
+          "能按固定观光时刻表安排吗？",
+          "市旅游页面没有列一般游客开放时间。入内前请查教区最新礼拜及通行安排，拍摄礼拜者或室内前先征询许可。"
+        ],
+        [
+          "教区博物馆藏品和教堂参观是同一件事吗？",
+          "市旅游页面另介绍圣像、礼仪器物及文献收藏。不要默认普通教堂参观涵盖这批收藏，应向教区询问独立的参观安排。"
+        ]
+      ]
+    },
+    "photo": {
+      "author": "Tiberiu Neag",
+      "source": "https://commons.wikimedia.org/wiki/File:Catedrala_Arhiepiscopiei_ortodoxe_Cluj_Napoca.jpg",
+      "license": "CC BY-SA 3.0 ro",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/ro/deed.en",
+      "date": "2012-08-13",
+      "sha1": "c120854d163312a3192c361e2384091f25bfe702"
+    }
+  },
+  "cetatuia-park": {
+    "caption": {
+      "en": "View across Cluj-Napoca from Cetățuia Park",
+      "zh": "从城堡山公园眺望克卢日老城"
+    },
+    "faq": {
+      "en": [
+        [
+          "Where is Cetățuia relative to Unirii Square?",
+          "It is on the hill north of the historic center, across the Someșul Mic. Use the park’s named map pin for the hillside approach; this is a climb rather than a flat circuit of the square."
+        ],
+        [
+          "Is park admission charged?",
+          "Visit Cluj lists free access to Cetățuia Park. Follow local notices for closures or works; this does not imply that every building on the plateau is open to visitors."
+        ],
+        [
+          "Where is the main city viewpoint?",
+          "The city visitor page identifies the southeast promenade near the Cetățuia Cross as a panorama point. Stay on the public path and look toward the old town rather than approaching unprotected edges."
+        ],
+        [
+          "Will I find an intact castle?",
+          "Only parts of the Habsburg fortification remain, including walls, buildings and two gates. Visit for the surviving features and the city view, rather than expecting a complete furnished castle."
+        ],
+        [
+          "Is it suitable for someone avoiding stairs?",
+          "The approach is uphill and routes differ. Check the actual access route before committing; the riverside Central Park offers a separate, flatter outing if the hill is unsuitable."
+        ],
+        [
+          "What historic period do the remains belong to?",
+          "The hill’s fortification dates to the eighteenth-century Habsburg period. The site later became a park and promenade around 1900, so the landscape combines military remains with a public leisure space."
+        ]
+      ],
+      "zh": [
+        [
+          "城堡山在联合广场的哪个方向？",
+          "它位于历史中心北面的山上，要过小索梅什河。使用公园专属地图标记找上山通道；这是一段爬坡行程，并非绕广场的平地散步。"
+        ],
+        [
+          "公园需要门票吗？",
+          "克卢日旅游局列为免费开放。施工或封闭以现场公告为准；公园免费并不表示山顶每一栋建筑都开放参观。"
+        ],
+        [
+          "主要的城市观景点在哪里？",
+          "市旅游页面指出，城堡山十字架附近的东南步道可以看城市全景。沿公共步道朝老城望，不要为取景靠近无防护边缘。"
+        ],
+        [
+          "能看到完整的城堡吗？",
+          "哈布斯堡防御工事只剩部分墙体、建筑与两座城门。适合看遗存和城市景观，不应按完整且有室内陈设的城堡来期待。"
+        ],
+        [
+          "不想走台阶的人适合去吗？",
+          "上山有坡度，不同通道条件也不同，出发前应核实实际路线。若爬坡不合适，河边中央公园是另一个较平缓的选择。"
+        ],
+        [
+          "遗存属于哪个历史时期？",
+          "山顶工事属于十八世纪哈布斯堡时期，约 1900 年起场地又作为公园和步道使用，因此今天能同时看到军事遗存与公共休憩景观。"
+        ]
+      ]
+    },
+    "photo": {
+      "author": "Choinowski",
+      "source": "https://commons.wikimedia.org/wiki/File:Cluj-Napoca_as_seen_from_Cet%C4%83%C8%9Buia_Park.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2014-09-16",
+      "sha1": "d60ce43ec048feb627a2088111dec718b045a0dc"
+    }
+  }
+}

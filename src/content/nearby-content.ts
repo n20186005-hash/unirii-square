@@ -1,5 +1,6 @@
 import type { Locale } from '@/i18n/routing';
 import images from './nearby-images.json';
+import verified from './nearby-verified.json';
 
 type Copy = [
   name: string,
@@ -219,7 +220,7 @@ const candidates: Place[] = [
     },
   },
   {
-    slug: 'tailors-tower', localName: 'Turnul Croitorilor', address: 'Strada Baba Novac',
+    slug: 'tailors-tower', localName: 'Turnul Croitorilor', address: 'Strada Baba Novac 2',
     kind: 'venue', source: spot('turnul-croitorilor'),
     operator: { en: 'Cluj-Napoca municipal cultural venues service', zh: '克卢日-纳波卡市文化场馆管理部门' },
     copy: {
@@ -247,13 +248,14 @@ const candidates: Place[] = [
 ];
 
 // Publish only complete entries whose photo reuse has been verified.
-export const places = candidates.filter(place => place.slug === 'central-park');
+export const places = candidates.filter(place => place.slug === 'central-park' || place.slug in verified);
 
 export const getPlace = (slug: string) => places.find(place => place.slug === slug);
-export const getPhoto = (place: Place) => place.slug === 'central-park' ? '/nearby/central-park.jpg' : images[place.slug];
+export const getPhoto = (place: Place) => '/nearby/' + place.slug + '.jpg';
+export const getVerified = (place: Place) => verified[place.slug as keyof typeof verified];
 
 export function placeMap(place: Place) {
-  const query = [place.localName, ...(
+  const query = place.slug === 'cetatuia-park' ? 'Cetățuia Park, Cluj-Napoca, Romania' : [place.localName, ...(
     place.localName === place.address ? [] : [place.address]
   ), 'Cluj-Napoca, Romania'].join(', ');
   return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(query);
@@ -261,6 +263,6 @@ export function placeMap(place: Place) {
 
 export function routeFromSquare(place: Place, mode: 'walking' | 'transit') {
   return 'https://www.google.com/maps/dir/?api=1&origin=Pia%C8%9Ba%20Unirii%2C%20Cluj-Napoca&destination='
-    + encodeURIComponent(place.localName + ', ' + place.address + ', Cluj-Napoca')
+    + encodeURIComponent(place.slug === 'cetatuia-park' ? 'Cetățuia Park, Cluj-Napoca' : place.localName + ', ' + place.address + ', Cluj-Napoca')
     + '&travelmode=' + mode;
 }

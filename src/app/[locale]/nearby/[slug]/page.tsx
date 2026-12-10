@@ -3,7 +3,7 @@ import { setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { getPhoto, getPlace, placeMap, places, routeFromSquare } from '@/content/nearby-content';
+import { getPhoto, getPlace, getVerified, placeMap, places, routeFromSquare } from '@/content/nearby-content';
 import { nearbyLabels } from '@/content/nearby-labels';
 import { routing } from '@/i18n/routing';
 import { pageMetadata } from '@/lib/page-metadata';
@@ -40,6 +40,8 @@ export default async function NearbyDetail({ params }: Props) {
   const labels = nearbyLabels[locale];
   const [name, description, approach, lookout, onward, question, answer] = place.copy[locale];
   const photo = getPhoto(place);
+  const verified = getVerified(place);
+  const checkedDate = verified ? "2026-12-09" : "2026-12-02";
   const map = placeMap(place);
   const kind = labels.kind[place.kind];
   const remote = place.slug === 'mina' || place.slug === 'ethnographic-park';
@@ -49,9 +51,9 @@ export default async function NearbyDetail({ params }: Props) {
     ...(place.operator ? [[labels.operator, place.operator[locale]]] : []),
     [labels.access, kind.note],
   ];
-  const faq = [[question, answer], [labels.where, approach], [labels.nextStop, onward]];
+  const faq = verified?.faq[locale] ?? [[question, answer], [labels.where, approach], [labels.nextStop, onward]];
   const directoryUrl = localePath(locale, '/nearby');
-  const nearby = places.filter(item => item.kind === place.kind && item.slug !== place.slug).slice(0, 3);
+  const nearby = places.filter(item => item.slug !== place.slug).sort((a, b) => Number(b.kind === place.kind) - Number(a.kind === place.kind)).slice(0, 3);
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'TouristAttraction',
@@ -79,8 +81,10 @@ export default async function NearbyDetail({ params }: Props) {
               <a className="mt-5 inline-flex min-h-11 items-center rounded-lg bg-water-700 px-5 py-2 text-sm font-semibold text-white hover:bg-water-800" href={map}>{labels.map} ↗</a>
             </div>
             <figure>
-              <img src={photo} alt={name} className="aspect-[4/3] w-full rounded-xl object-cover [background:var(--border-color)]" referrerPolicy="no-referrer" />
+              <img src={photo} alt={name} className={verified ? "max-h-[30rem] w-full rounded-xl object-contain [background:var(--border-color)]" : "aspect-[4/3] w-full rounded-xl object-cover [background:var(--border-color)]"} referrerPolicy="no-referrer" />
+              {verified ? <figcaption className="mt-2 text-sm [color:var(--text-secondary)]">{verified.caption[locale]} · <a className={link} href={verified.photo.source}>{verified.photo.author}</a> · <a className={link} href={verified.photo.licenseUrl}>{verified.photo.license}</a> · {verified.photo.date} · {locale === 'en' ? 'Original photograph; no edits.' : '原始照片，未编辑。'}</figcaption> : (
               <figcaption className="mt-2 text-sm [color:var(--text-secondary)]">{labels.photo} · <a className={link} href="https://commons.wikimedia.org/wiki/File:Central_Park_Cluj-Napoca.jpg">Marius Benta</a> · <a className={link} href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · {locale === 'en' ? 'Photographed in 2007; original Flickr photograph, displayed without edits.' : '摄于 2007 年；Flickr 原始照片，未编辑。'}</figcaption>
+              )}
             </figure>
           </div>
         </header>
@@ -101,7 +105,8 @@ export default async function NearbyDetail({ params }: Props) {
               ))}
             </dl>
             <a href={place.source} className={link + ' mt-4 inline-block'}>{labels.source} · Visit Cluj ↗</a>
-            <p className="mt-3 text-sm [color:var(--text-secondary)]">{locale === 'en' ? 'Sources checked: ' : '资料核对：'}<time dateTime="2026-12-02">2026-12-02</time>{locale === 'en' ? ' · Unirii Square editorial team. Check the venue’s current notice before visiting.' : ' · 联合广场编辑团队。到访前请以场馆最新公告为准。'}</p>
+            {verified && 'sourceExtra' in verified && <a className={link + ' mt-3 block'} href={verified.sourceExtra}>{verified.sourceExtraLabel} ↗</a>}
+            <p className="mt-3 text-sm [color:var(--text-secondary)]">{locale === 'en' ? 'Sources checked: ' : '资料核对：'}<time dateTime={checkedDate}>{checkedDate}</time>{locale === 'en' ? ' · Unirii Square editorial team. Check the venue’s current notice before visiting.' : ' · 联合广场编辑团队。到访前请以场馆最新公告为准。'}</p>
           </section>
           <section>
             <h2 className={heading}>{labels.route}</h2>

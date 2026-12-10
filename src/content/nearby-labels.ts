@@ -2,7 +2,7 @@ export const nearbyLabels = {
   en: {
     nearby: 'Explore nearby',
     directory: 'Places to visit near Unirii Square',
-    intro: 'Continue from Piața Unirii to Central Park for a green break. The guide includes a place map, a walking approach and practical visiting notes.',
+    intro: 'Explore gardens, city views and historic landmarks around Piața Unirii. Each guide includes a place map, an approach from the square and practical visiting notes.',
     all: 'See all nearby places',
     home: 'Unirii Square',
     about: 'About the site',
@@ -35,7 +35,7 @@ export const nearbyLabels = {
   zh: {
     nearby: '周边游览',
     directory: '联合广场周边景点',
-    intro: '从联合广场步行至中央公园，在林荫与湖畔放慢脚步。指南提供专属地图、接近路线及实用参观信息。',
+    intro: '从联合广场出发，探索花园、城市景观和历史地标。各篇指南提供专属地图、接近路线及实用参观信息。',
     all: '查看全部周边景点',
     home: '联合广场',
     about: '关于景点',
