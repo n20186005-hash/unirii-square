@@ -1,6 +1,10 @@
-import { useTranslations, useMessages } from 'next-intl';
+import { useTranslations, useMessages, useLocale } from 'next-intl';
+
+import { localePath } from '@/lib/paths';
+import type { Locale } from '@/i18n/routing';
 
 export default function Intro() {
+  const locale = useLocale() as Locale;
   const t = useTranslations('intro');
   const tOff = useTranslations('officialManagement');
   const messages = useMessages() as any;
@@ -22,7 +26,9 @@ export default function Intro() {
           className="text-lg leading-relaxed mb-12"
           style={{ color: 'var(--text-secondary)' }}
         >
-          {t('description')}
+          {t('description')}{' '}
+          <a className="underline" href="#walk">{tOff('walk')}</a> ·{' '}
+          <a className="underline" href={localePath(locale, '/nearby')}>{tOff('near')}</a>
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -72,7 +78,15 @@ export default function Intro() {
             {tOff('title')}
           </h2>
           <div className="text-base leading-relaxed whitespace-pre-wrap" style={{ color: 'var(--text-secondary)' }}>
-            {tOff('text')}
+            {tOff('text')}{' '}
+            <a className="underline" href="https://primariaclujnapoca.ro/cetateni/live-webcam/">{tOff('camera')}</a>
+          </div>
+          <div className="mt-4 text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+            {tOff('sources')} ·{' '}
+            <a className="underline" href="https://visitcluj.ro/tourist_spot/ansamblul-monumental-matia-corvin/">{tOff('monument')}</a> ·{' '}
+            <a className="underline" href="https://visitcluj.ro/tourist_spot/ruinele-de-constructii-romane/">{tOff('ruins')}</a> ·{' '}
+            <a className="underline" href="https://visitcluj.ro/tourist_spot/palatul-banffy/">{tOff('palace')}</a> ·{' '}
+            <a className="underline" href="https://www.airportcluj.ro/transport-si-acces/transport-public/">{tOff('bus')}</a>
           </div>
         </div>
       </div>
